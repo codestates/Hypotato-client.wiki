@@ -1,7 +1,7 @@
 - [홈](https://github.com/codestates/Hypotato-client/wiki)
 - 기획
  - [Requirements]()
- - [DB schema]()
+ * - [DB schema]()
  - [Prototype]()
  - [Wireframe]()
  - [UI Design]()
