@@ -1,7 +1,7 @@
 # 프로젝트 소개:
 
 ## LOGO
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F72bb0d72-fea6-4092-81fe-144ac0fbeabb%2Fpotato.jpg?table=block&id=7c08de40-2276-4b9c-8e76-a3ad05bffd63&width=100&userId=&cache=v2)
+![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F72bb0d72-fea6-4092-81fe-144ac0fbeabb%2Fpotato.jpg?table=block&id=7c08de40-2276-4b9c-8e76-a3ad05bffd63&width=200&userId=&cache=v2)
 
 About
 
