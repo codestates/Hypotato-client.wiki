@@ -1,1 +1,1 @@
-- 홈
+- [홈](https://github.com/codestates/Hypotato-client/wiki)
