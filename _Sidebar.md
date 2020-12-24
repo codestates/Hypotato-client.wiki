@@ -2,7 +2,7 @@
 
 - 기획
 
-  * [Requirements]()
+  * [Requirements](https://github.com/codestates/Hypotato-client/wiki/Requirements)
   * [DB schema]()
   * [Prototype]()
   * [Wireframe]()
