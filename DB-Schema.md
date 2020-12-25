@@ -1,3 +1,2 @@
 # DB Schema
-
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F6e80f19b-7339-4657-b46d-f0e52dd690c4%2FUntitled.png?table=block&id=e0b50a7f-9d4f-4974-a69a-0a8c271f04aa&width=2390&userId=&cache=v2)
+![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fc7e964b7-dde3-40b2-bdc7-5f56a90dcafd%2FUntitled.png?table=block&id=6ff8b259-2d1d-48f5-98c3-8620b473127b&width=1380&userId=&cache=v2)
