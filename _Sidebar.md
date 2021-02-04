@@ -4,8 +4,9 @@
 
   * [Requirements](https://github.com/codestates/Hypotato-client/wiki/Requirements)
   * [DB schema](https://github.com/codestates/Hypotato-client/wiki/DB-Schema)
+  * [FlowChart]()
   * [Wireframe]()
   * [UI Design]()
   * [Final App View]()
   * [API]()
-  * [FlowChart]()
+ 
