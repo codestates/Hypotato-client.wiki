@@ -3,10 +3,10 @@
 - 기획
 
   * [Requirements](https://github.com/codestates/Hypotato-client/wiki/Requirements)
+  * [Position]()
   * [DB schema](https://github.com/codestates/Hypotato-client/wiki/DB-Schema)
   * [FlowChart](https://github.com/codestates/Hypotato-client/wiki/FlowChart)
-  * [Wireframe]()
-  * [UI Design]()
+  * [Wireframe](https://github.com/codestates/Hypotato-client/wiki/Wireframe)
   * [Final App View]()
   * [API]()
  
