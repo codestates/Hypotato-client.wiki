@@ -3,7 +3,7 @@
 - 기획
 
   * [Requirements](https://github.com/codestates/Hypotato-client/wiki/Requirements)
-  * [Position]()
+  * [Position](https://github.com/codestates/Hypotato-client/wiki/Position)
   * [DB schema](https://github.com/codestates/Hypotato-client/wiki/DB-Schema)
   * [FlowChart](https://github.com/codestates/Hypotato-client/wiki/FlowChart)
   * [Wireframe](https://github.com/codestates/Hypotato-client/wiki/Wireframe)
