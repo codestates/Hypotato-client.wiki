@@ -7,6 +7,7 @@
   * [DB schema](https://github.com/codestates/Hypotato-client/wiki/DB-Schema)
   * [FlowChart](https://github.com/codestates/Hypotato-client/wiki/FlowChart)
   * [Wireframe](https://github.com/codestates/Hypotato-client/wiki/Wireframe)
-  * [Final App View](https://github.com/codestates/Hypotato-client/wiki/Final-App-View)
+  * [Stack]()
   * [API](https://github.com/codestates/Hypotato-client/wiki/API)
+  * [Final App View](https://github.com/codestates/Hypotato-client/wiki/Final-App-View)
  
