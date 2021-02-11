@@ -1,4 +1,4 @@
-# 프로젝트 소개: 하이퍼링크를 손쉽게 관리해보세요!
+## 프로젝트 소개: 나만의 하이퍼링크를 손쉽게 관리해보세요!
 
 ## Hypotato
 ![](https://user-images.githubusercontent.com/55384837/107605253-fa39d680-6c75-11eb-965e-32ab8fa20524.png)
