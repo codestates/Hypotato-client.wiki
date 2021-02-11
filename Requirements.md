@@ -2,8 +2,6 @@
 
 ### Bare minimum requirements
 
-_**하기 내용은 본 프로젝트의 최소 기능으로써 First Project 발표까지는 구현 될 예정입니다:**_
-
 Features
 * 밭(폴더) 관리 기능(추가, 수정, 삭제)
 * 감자(링크) 관리 기능(추가, 수정, 삭제)
