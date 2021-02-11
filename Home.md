@@ -1,7 +1,7 @@
 # 프로젝트 소개: 하이퍼링크를 손쉽게 관리해보세요!
 
 ## Hypotato
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fe0f4ae06-bf50-4eec-9573-58b75f134b96%2Fpotato.png?table=block&id=322f21a8-bec6-427e-9f42-ed230fb19277&width=150&userId=&cache=v2)
+![](https://user-images.githubusercontent.com/55384837/107605253-fa39d680-6c75-11eb-965e-32ab8fa20524.png)
 
 ## About
 
