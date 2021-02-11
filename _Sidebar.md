@@ -8,5 +8,5 @@
   * [FlowChart](https://github.com/codestates/Hypotato-client/wiki/FlowChart)
   * [Wireframe](https://github.com/codestates/Hypotato-client/wiki/Wireframe)
   * [Final App View](https://github.com/codestates/Hypotato-client/wiki/Final-App-View)
-  * [API]()
+  * [API](https://github.com/codestates/Hypotato-client/wiki/API)
  
