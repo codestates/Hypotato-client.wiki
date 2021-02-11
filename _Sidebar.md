@@ -5,7 +5,7 @@
   * [Requirements](https://github.com/codestates/Hypotato-client/wiki/Requirements)
   * [Position](https://github.com/codestates/Hypotato-client/wiki/Position)
   * [DB schema](https://github.com/codestates/Hypotato-client/wiki/DB-Schema)
-  * [Flow Chart](https://github.com/codestates/Hypotato-client/wiki/FlowChart)
+  * [Flow Chart](https://github.com/codestates/Hypotato-client/wiki/Flow-Chart)
   * [Wireframe](https://github.com/codestates/Hypotato-client/wiki/Wireframe)
   * [Stack](https://github.com/codestates/Hypotato-client/wiki/Stack)
   * [API](https://github.com/codestates/Hypotato-client/wiki/API)
