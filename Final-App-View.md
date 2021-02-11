@@ -1,5 +1,7 @@
-![](https://user-images.githubusercontent.com/55384837/107605954-f909a900-6c77-11eb-81a7-ff8f0d7d9662.png)
+# 폴더 관리
 
-![](https://user-images.githubusercontent.com/55384837/107605968-032ba780-6c78-11eb-8534-522cb241eab0.png)
+# 링크 관리
 
-![](https://user-images.githubusercontent.com/55384837/107605975-0888f200-6c78-11eb-9bb1-2d35deda3ca7.png)
+# 정지 링크 필터링
+
+* 정지 링크 : 링크 생성일 기준 7일동안 방문하지 않은 링크 
